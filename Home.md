@@ -29,5 +29,5 @@ fed into a person from
 everywhere.
 
 8. People make use of every 
-opportunity and places to 
+opportunity and place to 
 promote something.
