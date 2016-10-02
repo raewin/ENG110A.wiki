@@ -1,3 +1,33 @@
-When you have too much time and money, where do you go? People who have too much time and money will often seek entertainment through gambling. However, excessive gambling may lead to addiction that results in several problems. Some of these problems are losing much more money than you win, not having quality time with your family and suffering from withdrawal syndrome. Therefore, gambling addiction due to entertainment often result in financial, family and mental problems.
+1. INTRO
 
-First of all, believing that one will win the next bet often leads to losing more money. There is a Chinese saying, “out of ten bet, you will lose nine times”. Gamblers are willing to bet the farm and often the result are not what they expected. As a result of this, most of them tend to gamble away their money and seek ways to continue. The most common way they seek for is to loan money from illegal organizations. These organizations usually charges their clients with high interest rate that the clients can not afford to pay back. These clients often find themselves in a debt with an amount of money they have difficulty paying it off. Therefore, the chain of events can lead to financial problems.
+2. Everyone around you are 
+constantly trying to control 
+your mind.
+
+3. People are getting better 
+at making others comply.
+
+4. Experts are educating the 
+public on how some people 
+influence the others, so that 
+the public can be more aware 
+and avoid such tactics.
+
+5.Psychologists Anthony 
+Pratkanis claims that 
+persuasion is an issue in 
+modern democracy.
+
+6.People no longer have time 
+or interest for lengthy 
+dialogues.
+
+7.The root of the problem is 
+that many redundant 
+information are constantly 
+fed into a person from 
+everywhere.
+
+8.People make use of every 
+opportunity and places to 
+promote something.
